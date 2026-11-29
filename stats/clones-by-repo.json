@@ -1,8 +1,8 @@
 [
   {
     "repo": ".NET-toolbox",
-    "uniques": 52,
-    "count": 53
+    "uniques": 51,
+    "count": 51
   },
   {
     "repo": "Various-API-Standards",
@@ -16,8 +16,8 @@
   },
   {
     "repo": "Design-Patterns",
-    "uniques": 5,
-    "count": 5
+    "uniques": 4,
+    "count": 4
   },
   {
     "repo": "2D-sandbox",
@@ -30,7 +30,7 @@
     "count": 3
   },
   {
-    "repo": "ts89070",
+    "repo": "spotify-telegram-bot",
     "uniques": 3,
     "count": 3
   },
@@ -40,12 +40,12 @@
     "count": 5
   },
   {
-    "repo": "Asset-store",
-    "uniques": 3,
-    "count": 3
+    "repo": "ts89070",
+    "uniques": 2,
+    "count": 2
   },
   {
-    "repo": "spotify-telegram-bot",
+    "repo": "react-web-store",
     "uniques": 2,
     "count": 2
   },
@@ -55,7 +55,7 @@
     "count": 2
   },
   {
-    "repo": "Microsoft-Setup",
+    "repo": "parallax-js",
     "uniques": 2,
     "count": 2
   },
@@ -65,12 +65,12 @@
     "count": 2
   },
   {
-    "repo": "Cmpr",
+    "repo": "ChatApplication",
     "uniques": 2,
     "count": 2
   },
   {
-    "repo": "ChatApplication",
+    "repo": "Asset-store",
     "uniques": 2,
     "count": 2
   },
@@ -90,12 +90,12 @@
     "count": 1
   },
   {
-    "repo": "react-web-store",
+    "repo": "Microsoft-Setup",
     "uniques": 1,
     "count": 1
   },
   {
-    "repo": "parallax-js",
+    "repo": "Cmpr",
     "uniques": 1,
     "count": 1
   },
