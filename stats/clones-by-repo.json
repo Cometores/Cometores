@@ -1,8 +1,8 @@
 [
   {
     "repo": ".NET-toolbox",
-    "uniques": 57,
-    "count": 57
+    "uniques": 62,
+    "count": 62
   },
   {
     "repo": "Various-API-Standards",
@@ -15,22 +15,17 @@
     "count": 10
   },
   {
-    "repo": "Design-Patterns",
-    "uniques": 4,
-    "count": 4
-  },
-  {
     "repo": "2D-sandbox",
     "uniques": 4,
     "count": 5
   },
   {
-    "repo": "unity-editor-tools",
+    "repo": "spotify-telegram-bot",
     "uniques": 3,
     "count": 3
   },
   {
-    "repo": "spotify-telegram-bot",
+    "repo": "react-web-store",
     "uniques": 3,
     "count": 3
   },
@@ -40,12 +35,22 @@
     "count": 6
   },
   {
-    "repo": "ts89070",
+    "repo": "Design-Patterns",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "ChatApplication",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "unity-editor-tools",
     "uniques": 2,
     "count": 2
   },
   {
-    "repo": "react-web-store",
+    "repo": "ts89070",
     "uniques": 2,
     "count": 2
   },
@@ -60,12 +65,17 @@
     "count": 2
   },
   {
+    "repo": "Microsoft-Setup",
+    "uniques": 2,
+    "count": 2
+  },
+  {
     "repo": "FBlockEXE",
     "uniques": 2,
     "count": 2
   },
   {
-    "repo": "ChatApplication",
+    "repo": "Cmpr",
     "uniques": 2,
     "count": 2
   },
@@ -86,16 +96,6 @@
   },
   {
     "repo": "UE-Shooter",
-    "uniques": 1,
-    "count": 1
-  },
-  {
-    "repo": "Microsoft-Setup",
-    "uniques": 1,
-    "count": 1
-  },
-  {
-    "repo": "Cmpr",
     "uniques": 1,
     "count": 1
   },
