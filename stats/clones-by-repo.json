@@ -2,15 +2,30 @@
   {
     "repo": ".NET-toolbox",
     "uniques": 71,
-    "count": 72
+    "count": 73
+  },
+  {
+    "repo": "FBlockEXE",
+    "uniques": 8,
+    "count": 8
   },
   {
     "repo": "Unity-Platformer",
-    "uniques": 7,
-    "count": 10
+    "uniques": 6,
+    "count": 9
+  },
+  {
+    "repo": "parallax-js",
+    "uniques": 5,
+    "count": 5
   },
   {
     "repo": "Various-API-Standards",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "spotify-telegram-bot",
     "uniques": 4,
     "count": 4
   },
@@ -20,24 +35,14 @@
     "count": 7
   },
   {
-    "repo": "parallax-js",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "FBlockEXE",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "Design-Patterns",
-    "uniques": 4,
-    "count": 4
-  },
-  {
     "repo": "Asset-store",
     "uniques": 4,
     "count": 4
+  },
+  {
+    "repo": "WebApi-Auth",
+    "uniques": 3,
+    "count": 3
   },
   {
     "repo": "unity-editor-tools",
@@ -45,7 +50,7 @@
     "count": 3
   },
   {
-    "repo": "spotify-telegram-bot",
+    "repo": "react-web-store",
     "uniques": 3,
     "count": 3
   },
@@ -55,12 +60,22 @@
     "count": 3
   },
   {
+    "repo": "Design-Patterns",
+    "uniques": 3,
+    "count": 3
+  },
+  {
     "repo": "Cmpr",
     "uniques": 3,
     "count": 3
   },
   {
-    "repo": "WebApi-Auth",
+    "repo": "2D-sandbox",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "UE-Tanks",
     "uniques": 2,
     "count": 2
   },
@@ -73,21 +88,6 @@
     "repo": "ts89070",
     "uniques": 2,
     "count": 2
-  },
-  {
-    "repo": "react-web-store",
-    "uniques": 2,
-    "count": 2
-  },
-  {
-    "repo": "2D-sandbox",
-    "uniques": 2,
-    "count": 2
-  },
-  {
-    "repo": "UE-Tanks",
-    "uniques": 1,
-    "count": 1
   },
   {
     "repo": "POSIX-lab",
