@@ -1,13 +1,8 @@
 [
   {
     "repo": ".NET-toolbox",
-    "uniques": 66,
-    "count": 68
-  },
-  {
-    "repo": "Unity-Platformer",
-    "uniques": 8,
-    "count": 11
+    "uniques": 63,
+    "count": 65
   },
   {
     "repo": "FBlockEXE",
@@ -20,17 +15,22 @@
     "count": 8
   },
   {
-    "repo": "spotify-telegram-bot",
-    "uniques": 5,
-    "count": 5
+    "repo": "Unity-Platformer",
+    "uniques": 6,
+    "count": 9
   },
   {
-    "repo": "Various-API-Standards",
+    "repo": "spotify-telegram-bot",
+    "uniques": 6,
+    "count": 6
+  },
+  {
+    "repo": "unity-editor-tools",
     "uniques": 4,
     "count": 4
   },
   {
-    "repo": "unity-editor-tools",
+    "repo": "react-web-store",
     "uniques": 4,
     "count": 4
   },
@@ -40,27 +40,7 @@
     "count": 7
   },
   {
-    "repo": "Asset-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
     "repo": "WebApi-Auth",
-    "uniques": 3,
-    "count": 3
-  },
-  {
-    "repo": "react-web-store",
-    "uniques": 3,
-    "count": 3
-  },
-  {
-    "repo": "Microsoft-Setup",
-    "uniques": 3,
-    "count": 3
-  },
-  {
-    "repo": "Design-Patterns",
     "uniques": 3,
     "count": 3
   },
@@ -70,9 +50,19 @@
     "count": 3
   },
   {
+    "repo": "Asset-store",
+    "uniques": 3,
+    "count": 3
+  },
+  {
     "repo": "2D-sandbox",
     "uniques": 3,
     "count": 3
+  },
+  {
+    "repo": "Various-API-Standards",
+    "uniques": 2,
+    "count": 2
   },
   {
     "repo": "UE-Tanks",
@@ -88,6 +78,16 @@
     "repo": "ts89070",
     "uniques": 2,
     "count": 2
+  },
+  {
+    "repo": "Microsoft-Setup",
+    "uniques": 2,
+    "count": 2
+  },
+  {
+    "repo": "Design-Patterns",
+    "uniques": 2,
+    "count": 3
   },
   {
     "repo": "POSIX-lab",
