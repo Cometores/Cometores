@@ -1,18 +1,18 @@
 [
   {
     "repo": ".NET-toolbox",
-    "uniques": 60,
-    "count": 62
+    "uniques": 53,
+    "count": 55
   },
   {
     "repo": "FBlockEXE",
-    "uniques": 10,
-    "count": 10
+    "uniques": 11,
+    "count": 11
   },
   {
     "repo": "Unity-Platformer",
     "uniques": 9,
-    "count": 12
+    "count": 9
   },
   {
     "repo": "parallax-js",
@@ -32,7 +32,12 @@
   {
     "repo": "react-forum",
     "uniques": 6,
-    "count": 9
+    "count": 6
+  },
+  {
+    "repo": "2D-sandbox",
+    "uniques": 6,
+    "count": 6
   },
   {
     "repo": "react-web-store",
@@ -40,22 +45,32 @@
     "count": 5
   },
   {
-    "repo": "UE-Tanks",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "Asset-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
     "repo": "WebApi-Auth",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "UE-Shooter",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "Design-Patterns",
+    "uniques": 4,
+    "count": 5
+  },
+  {
+    "repo": "ChatApplication",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "Various-API-Standards",
     "uniques": 3,
     "count": 3
   },
   {
-    "repo": "UE-Shooter",
+    "repo": "UE-Tanks",
     "uniques": 3,
     "count": 3
   },
@@ -65,9 +80,14 @@
     "count": 3
   },
   {
-    "repo": "Design-Patterns",
+    "repo": "POSIX-lab",
     "uniques": 3,
-    "count": 4
+    "count": 3
+  },
+  {
+    "repo": "Microsoft-Setup",
+    "uniques": 3,
+    "count": 3
   },
   {
     "repo": "Cmpr",
@@ -75,29 +95,9 @@
     "count": 3
   },
   {
-    "repo": "ChatApplication",
+    "repo": "Asset-store",
     "uniques": 3,
     "count": 3
-  },
-  {
-    "repo": "2D-sandbox",
-    "uniques": 3,
-    "count": 3
-  },
-  {
-    "repo": "Various-API-Standards",
-    "uniques": 2,
-    "count": 2
-  },
-  {
-    "repo": "POSIX-lab",
-    "uniques": 2,
-    "count": 2
-  },
-  {
-    "repo": "Microsoft-Setup",
-    "uniques": 2,
-    "count": 2
   },
   {
     "repo": "Casino-TDD",
