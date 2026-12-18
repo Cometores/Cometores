@@ -1,13 +1,13 @@
 [
   {
     "repo": ".NET-toolbox",
-    "uniques": 26,
-    "count": 30
+    "uniques": 20,
+    "count": 24
   },
   {
     "repo": "FBlockEXE",
-    "uniques": 17,
-    "count": 17
+    "uniques": 16,
+    "count": 16
   },
   {
     "repo": "Unity-Platformer",
@@ -45,6 +45,11 @@
     "count": 6
   },
   {
+    "repo": "ts89070",
+    "uniques": 6,
+    "count": 6
+  },
+  {
     "repo": "spotify-telegram-bot",
     "uniques": 6,
     "count": 6
@@ -60,24 +65,9 @@
     "count": 6
   },
   {
-    "repo": "ts89070",
-    "uniques": 5,
-    "count": 5
-  },
-  {
     "repo": "react-web-store",
     "uniques": 5,
     "count": 5
-  },
-  {
-    "repo": "Asset-store",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "UE-Shooter",
-    "uniques": 4,
-    "count": 4
   },
   {
     "repo": "Microsoft-Setup",
@@ -95,6 +85,11 @@
     "count": 4
   },
   {
+    "repo": "Asset-store",
+    "uniques": 4,
+    "count": 4
+  },
+  {
     "repo": "WebApi-Auth",
     "uniques": 3,
     "count": 3
@@ -103,6 +98,11 @@
     "repo": "Casino-TDD",
     "uniques": 3,
     "count": 3
+  },
+  {
+    "repo": "UE-Shooter",
+    "uniques": 2,
+    "count": 2
   },
   {
     "repo": "Anlzr",
