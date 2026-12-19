@@ -1,36 +1,31 @@
 [
   {
-    "repo": ".NET-toolbox",
-    "uniques": 20,
-    "count": 24
-  },
-  {
     "repo": "FBlockEXE",
     "uniques": 16,
     "count": 16
   },
   {
-    "repo": "Unity-Platformer",
+    "repo": ".NET-toolbox",
     "uniques": 14,
-    "count": 15
+    "count": 18
+  },
+  {
+    "repo": "Unity-Platformer",
+    "uniques": 12,
+    "count": 13
   },
   {
     "repo": "2D-sandbox",
-    "uniques": 10,
-    "count": 10
-  },
-  {
-    "repo": "parallax-js",
-    "uniques": 9,
-    "count": 10
+    "uniques": 11,
+    "count": 11
   },
   {
     "repo": "UE-Tanks",
-    "uniques": 8,
-    "count": 8
+    "uniques": 9,
+    "count": 9
   },
   {
-    "repo": "Design-Patterns",
+    "repo": "parallax-js",
     "uniques": 7,
     "count": 8
   },
@@ -40,22 +35,7 @@
     "count": 7
   },
   {
-    "repo": "unity-editor-tools",
-    "uniques": 6,
-    "count": 6
-  },
-  {
     "repo": "ts89070",
-    "uniques": 6,
-    "count": 6
-  },
-  {
-    "repo": "spotify-telegram-bot",
-    "uniques": 6,
-    "count": 6
-  },
-  {
-    "repo": "react-forum",
     "uniques": 6,
     "count": 6
   },
@@ -65,9 +45,34 @@
     "count": 6
   },
   {
+    "repo": "Design-Patterns",
+    "uniques": 6,
+    "count": 7
+  },
+  {
+    "repo": "spotify-telegram-bot",
+    "uniques": 5,
+    "count": 5
+  },
+  {
     "repo": "react-web-store",
     "uniques": 5,
     "count": 5
+  },
+  {
+    "repo": "Asset-store",
+    "uniques": 5,
+    "count": 5
+  },
+  {
+    "repo": "unity-editor-tools",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "react-forum",
+    "uniques": 4,
+    "count": 4
   },
   {
     "repo": "Microsoft-Setup",
@@ -85,19 +90,14 @@
     "count": 4
   },
   {
-    "repo": "Asset-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "WebApi-Auth",
-    "uniques": 3,
-    "count": 3
-  },
-  {
     "repo": "Casino-TDD",
     "uniques": 3,
     "count": 3
+  },
+  {
+    "repo": "WebApi-Auth",
+    "uniques": 2,
+    "count": 2
   },
   {
     "repo": "UE-Shooter",
