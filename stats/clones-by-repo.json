@@ -1,43 +1,43 @@
 [
   {
-    "repo": "FBlockEXE",
-    "uniques": 15,
-    "count": 15
-  },
-  {
-    "repo": "2D-sandbox",
-    "uniques": 13,
-    "count": 13
-  },
-  {
     "repo": "Unity-Platformer",
-    "uniques": 12,
-    "count": 13
-  },
-  {
-    "repo": ".NET-toolbox",
-    "uniques": 12,
+    "uniques": 14,
     "count": 16
   },
   {
-    "repo": "UE-Tanks",
-    "uniques": 9,
-    "count": 9
+    "repo": "2D-sandbox",
+    "uniques": 12,
+    "count": 12
   },
   {
-    "repo": "parallax-js",
-    "uniques": 7,
-    "count": 8
+    "repo": "FBlockEXE",
+    "uniques": 11,
+    "count": 11
   },
   {
     "repo": "Design-Patterns",
-    "uniques": 7,
+    "uniques": 11,
+    "count": 12
+  },
+  {
+    "repo": ".NET-toolbox",
+    "uniques": 10,
+    "count": 13
+  },
+  {
+    "repo": "UE-Tanks",
+    "uniques": 8,
     "count": 8
   },
   {
     "repo": "POSIX-lab",
+    "uniques": 7,
+    "count": 7
+  },
+  {
+    "repo": "parallax-js",
     "uniques": 6,
-    "count": 6
+    "count": 7
   },
   {
     "repo": "Various-API-Standards",
@@ -56,11 +56,6 @@
   },
   {
     "repo": "react-web-store",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "spotify-telegram-bot",
     "uniques": 4,
     "count": 4
   },
@@ -100,13 +95,18 @@
     "count": 3
   },
   {
+    "repo": "spotify-telegram-bot",
+    "uniques": 3,
+    "count": 3
+  },
+  {
     "repo": "WebApi-Auth",
     "uniques": 2,
     "count": 2
   },
   {
     "repo": "Anlzr",
-    "uniques": 1,
-    "count": 1
+    "uniques": 2,
+    "count": 2
   }
 ]
