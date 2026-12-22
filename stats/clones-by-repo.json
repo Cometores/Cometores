@@ -1,18 +1,13 @@
 [
   {
     "repo": "Unity-Platformer",
-    "uniques": 14,
-    "count": 16
+    "uniques": 12,
+    "count": 14
   },
   {
     "repo": "2D-sandbox",
     "uniques": 12,
-    "count": 12
-  },
-  {
-    "repo": "FBlockEXE",
-    "uniques": 11,
-    "count": 11
+    "count": 13
   },
   {
     "repo": "Design-Patterns",
@@ -21,8 +16,13 @@
   },
   {
     "repo": ".NET-toolbox",
+    "uniques": 11,
+    "count": 14
+  },
+  {
+    "repo": "FBlockEXE",
     "uniques": 10,
-    "count": 13
+    "count": 10
   },
   {
     "repo": "UE-Tanks",
@@ -30,12 +30,12 @@
     "count": 8
   },
   {
-    "repo": "POSIX-lab",
-    "uniques": 7,
-    "count": 7
+    "repo": "ts89070",
+    "uniques": 6,
+    "count": 6
   },
   {
-    "repo": "parallax-js",
+    "repo": "POSIX-lab",
     "uniques": 6,
     "count": 7
   },
@@ -50,32 +50,42 @@
     "count": 5
   },
   {
-    "repo": "ts89070",
+    "repo": "react-web-store",
     "uniques": 5,
     "count": 5
   },
   {
-    "repo": "react-web-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
     "repo": "react-forum",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "Microsoft-Setup",
-    "uniques": 4,
+    "uniques": 5,
     "count": 5
   },
   {
+    "repo": "parallax-js",
+    "uniques": 5,
+    "count": 5
+  },
+  {
+    "repo": "Microsoft-Setup",
+    "uniques": 5,
+    "count": 6
+  },
+  {
     "repo": "Cmpr",
-    "uniques": 4,
-    "count": 4
+    "uniques": 5,
+    "count": 5
   },
   {
     "repo": "ChatApplication",
+    "uniques": 5,
+    "count": 5
+  },
+  {
+    "repo": "Asset-store",
+    "uniques": 5,
+    "count": 5
+  },
+  {
+    "repo": "UE-Shooter",
     "uniques": 4,
     "count": 4
   },
@@ -85,27 +95,17 @@
     "count": 4
   },
   {
-    "repo": "Asset-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "UE-Shooter",
-    "uniques": 3,
-    "count": 3
-  },
-  {
     "repo": "spotify-telegram-bot",
     "uniques": 3,
     "count": 3
   },
   {
-    "repo": "WebApi-Auth",
-    "uniques": 2,
-    "count": 2
+    "repo": "Anlzr",
+    "uniques": 3,
+    "count": 3
   },
   {
-    "repo": "Anlzr",
+    "repo": "WebApi-Auth",
     "uniques": 2,
     "count": 2
   }
