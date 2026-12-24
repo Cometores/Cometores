@@ -50,11 +50,6 @@
     "count": 5
   },
   {
-    "repo": "UE-Shooter",
-    "uniques": 5,
-    "count": 5
-  },
-  {
     "repo": "react-forum",
     "uniques": 5,
     "count": 5
@@ -83,6 +78,11 @@
     "repo": "Asset-store",
     "uniques": 5,
     "count": 5
+  },
+  {
+    "repo": "UE-Shooter",
+    "uniques": 4,
+    "count": 4
   },
   {
     "repo": "react-web-store",
