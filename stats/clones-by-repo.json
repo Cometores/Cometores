@@ -1,76 +1,56 @@
 [
   {
     "repo": "Unity-Platformer",
-    "uniques": 13,
-    "count": 15
-  },
-  {
-    "repo": "2D-sandbox",
-    "uniques": 13,
-    "count": 14
-  },
-  {
-    "repo": "FBlockEXE",
     "uniques": 12,
-    "count": 12
+    "count": 15
   },
   {
     "repo": ".NET-toolbox",
-    "uniques": 12,
-    "count": 15
+    "uniques": 11,
+    "count": 14
+  },
+  {
+    "repo": "2D-sandbox",
+    "uniques": 10,
+    "count": 12
   },
   {
     "repo": "Design-Patterns",
-    "uniques": 11,
-    "count": 11
-  },
-  {
-    "repo": "UE-Tanks",
     "uniques": 9,
     "count": 9
   },
   {
-    "repo": "ts89070",
+    "repo": "FBlockEXE",
+    "uniques": 8,
+    "count": 8
+  },
+  {
+    "repo": "UE-Tanks",
     "uniques": 7,
     "count": 7
   },
   {
-    "repo": "POSIX-lab",
-    "uniques": 7,
-    "count": 8
+    "repo": "unity-editor-tools",
+    "uniques": 6,
+    "count": 11
   },
   {
-    "repo": "Various-API-Standards",
-    "uniques": 5,
+    "repo": "ts89070",
+    "uniques": 6,
     "count": 6
   },
   {
-    "repo": "unity-editor-tools",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "react-forum",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "parallax-js",
-    "uniques": 5,
-    "count": 5
+    "repo": "POSIX-lab",
+    "uniques": 6,
+    "count": 7
   },
   {
     "repo": "Microsoft-Setup",
-    "uniques": 5,
-    "count": 6
+    "uniques": 6,
+    "count": 7
   },
   {
     "repo": "Cmpr",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "ChatApplication",
     "uniques": 5,
     "count": 5
   },
@@ -80,22 +60,22 @@
     "count": 5
   },
   {
+    "repo": "Anlzr",
+    "uniques": 5,
+    "count": 5
+  },
+  {
+    "repo": "Various-API-Standards",
+    "uniques": 4,
+    "count": 5
+  },
+  {
     "repo": "UE-Shooter",
     "uniques": 4,
     "count": 4
   },
   {
-    "repo": "react-web-store",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "Casino-TDD",
-    "uniques": 4,
-    "count": 4
-  },
-  {
-    "repo": "Anlzr",
+    "repo": "parallax-js",
     "uniques": 4,
     "count": 4
   },
@@ -105,8 +85,28 @@
     "count": 3
   },
   {
-    "repo": "spotify-telegram-bot",
+    "repo": "react-web-store",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "react-forum",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "Casino-TDD",
+    "uniques": 3,
+    "count": 3
+  },
+  {
+    "repo": "ChatApplication",
     "uniques": 2,
     "count": 2
+  },
+  {
+    "repo": "spotify-telegram-bot",
+    "uniques": 1,
+    "count": 1
   }
 ]
