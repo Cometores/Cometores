@@ -6,28 +6,23 @@
   },
   {
     "repo": "Unity-Platformer",
-    "uniques": 11,
-    "count": 15
+    "uniques": 9,
+    "count": 13
   },
   {
     "repo": "unity-editor-tools",
     "uniques": 9,
-    "count": 15
-  },
-  {
-    "repo": "Design-Patterns",
-    "uniques": 9,
-    "count": 9
+    "count": 16
   },
   {
     "repo": "2D-sandbox",
     "uniques": 8,
-    "count": 12
+    "count": 39
   },
   {
-    "repo": "ts89070",
-    "uniques": 6,
-    "count": 6
+    "repo": "Design-Patterns",
+    "uniques": 7,
+    "count": 7
   },
   {
     "repo": "Anlzr",
@@ -35,9 +30,9 @@
     "count": 6
   },
   {
-    "repo": "Microsoft-Setup",
+    "repo": "Various-API-Standards",
     "uniques": 5,
-    "count": 5
+    "count": 8
   },
   {
     "repo": "FBlockEXE",
@@ -45,22 +40,7 @@
     "count": 5
   },
   {
-    "repo": "Cmpr",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "Asset-store",
-    "uniques": 5,
-    "count": 5
-  },
-  {
-    "repo": "Various-API-Standards",
-    "uniques": 4,
-    "count": 7
-  },
-  {
-    "repo": "UE-Tanks",
+    "repo": "ts89070",
     "uniques": 4,
     "count": 4
   },
@@ -68,6 +48,21 @@
     "repo": "parallax-js",
     "uniques": 4,
     "count": 5
+  },
+  {
+    "repo": "Microsoft-Setup",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "Cmpr",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "Asset-store",
+    "uniques": 4,
+    "count": 4
   },
   {
     "repo": "WebApi-Auth",
@@ -90,17 +85,22 @@
     "count": 4
   },
   {
-    "repo": "Casino-TDD",
-    "uniques": 3,
-    "count": 3
+    "repo": "UE-Tanks",
+    "uniques": 2,
+    "count": 2
   },
   {
-    "repo": "react-web-store",
+    "repo": "Casino-TDD",
     "uniques": 2,
     "count": 2
   },
   {
     "repo": "spotify-telegram-bot",
+    "uniques": 1,
+    "count": 1
+  },
+  {
+    "repo": "react-web-store",
     "uniques": 1,
     "count": 1
   },
