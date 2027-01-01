@@ -5,9 +5,14 @@
     "count": 15
   },
   {
+    "repo": "Design-Patterns",
+    "uniques": 10,
+    "count": 10
+  },
+  {
     "repo": ".NET-toolbox",
-    "uniques": 11,
-    "count": 13
+    "uniques": 9,
+    "count": 11
   },
   {
     "repo": "unity-editor-tools",
@@ -15,19 +20,9 @@
     "count": 16
   },
   {
-    "repo": "Design-Patterns",
-    "uniques": 8,
-    "count": 8
-  },
-  {
     "repo": "2D-sandbox",
     "uniques": 8,
     "count": 39
-  },
-  {
-    "repo": "ts89070",
-    "uniques": 5,
-    "count": 5
   },
   {
     "repo": "Anlzr",
@@ -35,9 +30,19 @@
     "count": 5
   },
   {
+    "repo": "WebApi-Auth",
+    "uniques": 4,
+    "count": 4
+  },
+  {
     "repo": "Various-API-Standards",
     "uniques": 4,
     "count": 6
+  },
+  {
+    "repo": "ts89070",
+    "uniques": 4,
+    "count": 4
   },
   {
     "repo": "FBlockEXE",
@@ -48,11 +53,6 @@
     "repo": "Asset-store",
     "uniques": 4,
     "count": 4
-  },
-  {
-    "repo": "WebApi-Auth",
-    "uniques": 3,
-    "count": 3
   },
   {
     "repo": "UE-Shooter",
