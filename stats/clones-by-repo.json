@@ -1,8 +1,8 @@
 [
   {
     "repo": "Unity-Platformer",
-    "uniques": 11,
-    "count": 15
+    "uniques": 12,
+    "count": 30
   },
   {
     "repo": "Design-Patterns",
@@ -21,8 +21,8 @@
   },
   {
     "repo": "2D-sandbox",
-    "uniques": 8,
-    "count": 39
+    "uniques": 7,
+    "count": 38
   },
   {
     "repo": "Anlzr",
@@ -45,12 +45,17 @@
     "count": 4
   },
   {
-    "repo": "FBlockEXE",
+    "repo": "POSIX-lab",
     "uniques": 4,
     "count": 4
   },
   {
-    "repo": "Asset-store",
+    "repo": "Microsoft-Setup",
+    "uniques": 4,
+    "count": 4
+  },
+  {
+    "repo": "FBlockEXE",
     "uniques": 4,
     "count": 4
   },
@@ -65,24 +70,14 @@
     "count": 3
   },
   {
-    "repo": "POSIX-lab",
+    "repo": "Cmpr",
     "uniques": 3,
     "count": 3
   },
   {
-    "repo": "parallax-js",
-    "uniques": 3,
-    "count": 4
-  },
-  {
-    "repo": "Microsoft-Setup",
+    "repo": "Asset-store",
     "uniques": 3,
     "count": 3
-  },
-  {
-    "repo": "UE-Tanks",
-    "uniques": 2,
-    "count": 2
   },
   {
     "repo": "react-forum",
@@ -90,14 +85,19 @@
     "count": 2
   },
   {
-    "repo": "Cmpr",
+    "repo": "parallax-js",
     "uniques": 2,
-    "count": 2
+    "count": 3
   },
   {
     "repo": "Casino-TDD",
     "uniques": 2,
     "count": 2
+  },
+  {
+    "repo": "UE-Tanks",
+    "uniques": 1,
+    "count": 1
   },
   {
     "repo": "react-web-store",
